@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>John Mazur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Rajdhani:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scanline"></div>
+
+    <header class="topbar">
+      <nav class="navbar container">
+        <a class="logo" href="#home">Frontend Developer</a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#works">My Works </a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero container reveal">
+        <div class="hero-text">
+          <p class="label">Dev Log // 0.1</p>
+          <h1>John Mazur</h1>
+          <p class="subtitle">Frontend Developer · UI Designer</p>
+          <a class="cta" href="#works">Check my works</a>
+        </div>
+        <div class="hero-photo-wrap">
+          <img class="hero-photo" src="src/photo.jpg" alt="photo" />
+        </div>
+      </section>
+
+      <section id="about" class="about container panel reveal">
+        <h2>About Me</h2>
+        <p>
+          I create concise, atmospheric web interfaces with an emphasis on mood,
+          typography, and the rhythm of animations. I'm drawn to the aesthetics
+          of techno-drama: deep shadows, warning indicators, structured grids,
+          and a sense of operational command.
+        </p>
+        <p>
+          In my work, I combine clean HTML/CSS/JS with attention to UX details:
+          from contrast to micro-interactions during scrolling.
+        </p>
+      </section>
+
+      <section id="works" class="works container panel reveal">
+        <h2>My Works</h2>
+        <div class="work-grid">
+          <article class="work-card panel">
+            <h3>AT Field Dashboard</h3>
+            <p>
+              Concept for a dashboard for monitoring systems with cinematic HUD
+              elements and neon state markers.
+            </p>
+          </article>
+          <article class="work-card panel">
+            <h3>GeoFront: Tactical UI</h3>
+            <p>
+              Single-page landing with a dark interface, aggressive geometry,
+              and dynamic section transitions.
+            </p>
+          </article>
+          <article class="work-card panel">
+            <h3>Archive 1997</h3>
+            <p>
+              Interactive web archive with CRT effect, scanlines, and
+              chronometric signatures in the style of analog terminals.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="footer panel reveal">
+      <p>Contact: artem.koval.dev@proton.me</p>
+      <p>© 2026 PORTFOLIO. Stay synchronized.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
